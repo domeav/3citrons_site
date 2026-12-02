@@ -37,3 +37,16 @@
   </FilesMatch>
 
 </IfModule>
+
+# BEGIN force-https (added 2026-10-28)
+<IfModule mod_rewrite.c>
+RewriteEngine on
+RewriteCond %{HTTPS} off
+RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/
+RewriteRule (.*) https://%{HTTP_HOST}/$1 [R=301,L]
+</IfModule>
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+# END force-https

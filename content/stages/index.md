@@ -8,22 +8,6 @@ title = "Cours 2026/2027"
 
 Nouveauté de l'année, 5 stages "week-ends" pour découvrir ou approfondir la pratique d'une des techniques de gravure pendant deux jours.
 
-### 3 et 4 octobre : linogravure · impression textile avec Sarah
-Chaque participant•e sera accompagné•é dans la création d'une ou plusieurs images en linogravure, afin de les imprimer sur les textiles de son choix.  
-Tout le matériel sera fourni (encre, lino, gouge, papier) sauf le textile que vous devrez choisir et apporter avec vous. Vous pourrez en prendre plusieurs, mais préférez du coton ou autre matière naturelle pour une meilleure tenue de l'encre.
-
-Informations et inscriptions : [sarahblt9@gmail.com](mailto:sarahblt9@gmail.com)
-
-![textile](./textile.jpeg "banner")
-
-### 14 et 15 novembre : eau-forte avec Clotilde 
-Comme dirait notre élève-présidente préférée « Viens, ça va être super parce qu'on va tous graver, bordel ! ». Et que va-t-on graver cette fois-ci ?  
-Ce stage sera l'occasion de pratiquer la gravure à l'eau-forte, c'est à dire par la morsure d'une plaque de suivre dans un produit chimique qui creuse l'image. Et c'est beaucoup plus clair quand on le fait que quand on en parle !
-
-Informations et inscriptions : [atelier@3citrons.art](mailto:atelier@3citrons.art)
-
-![Eau forte](./eauforte.jpg "banner")
-
 ### 30 et 31 janvier : burin avec Léo 
 Pendant deux jours, ce stage va vous permettre de découvrir sereinement et dans la bonne humeur cette technique ancestrale de gravure en taille douce.
 Cette façon de graver permet, avec la simple utilisation d'un outil, de traits et de points, d'exprimer toutes sortes d'univers : abstraits, figuratifs, sobres ou foisonnants de détails, tous les styles sont possibles !  
@@ -33,6 +17,14 @@ Après cela, rien ne vous empêchera de l'adopter pour votre propre pratique art
 Informations et inscriptions : [crealeopaul@gmail.com](mailto:crealeopaul@gmail.com)
 
 ![burin](./burin.jpg "banner")
+
+### 13 et 14 mars : linogravure · impression textile avec Sarah
+Chaque participant•e sera accompagné•é dans la création d'une ou plusieurs images en linogravure, afin de les imprimer sur les textiles de son choix.  
+Tout le matériel sera fourni (encre, lino, gouge, papier) sauf le textile que vous devrez choisir et apporter avec vous. Vous pourrez en prendre plusieurs, mais préférez du coton ou autre matière naturelle pour une meilleure tenue de l'encre.
+
+Informations et inscriptions : [sarahblt9@gmail.com](mailto:sarahblt9@gmail.com)
+
+![textile](./textile.jpeg "banner")
 
 ### 3 et 4 avril : minis stages adulte-enfant(s) avec Clotilde 
 On va tous graver, ça commence tout petit déjà et ça dure longtemps… et même on peut le faire tous ensemble !  
@@ -64,6 +56,20 @@ Tarifs : 145€ puis dégressif 130€ le deuxième et 125€ le troisième et 
 À partir de 7 ans  
 Samedi ou dimanche 14h – 17h  
 Tarifs : 40€ adulte ; 20€ enfant ; 15€ (le deuxième enfant) + 10€ par adulte et 5€ par enfant d'adhésion à l'association pour l'année 2026-2027
+
+{{< endsection >}}
+
+{{< startsection blue-background >}}
+## Stages déjà passés cette année
+
+### 14 et 15 novembre : eau-forte avec Clotilde 
+Comme dirait notre élève-présidente préférée « Viens, ça va être super parce qu'on va tous graver, bordel ! ». Et que va-t-on graver cette fois-ci ?  
+Ce stage sera l'occasion de pratiquer la gravure à l'eau-forte, c'est à dire par la morsure d'une plaque de suivre dans un produit chimique qui creuse l'image. Et c'est beaucoup plus clair quand on le fait que quand on en parle !
+
+Informations et inscriptions : [atelier@3citrons.art](mailto:atelier@3citrons.art)
+
+![Eau forte](./eauforte.jpg "banner")
+
 
 {{< endsection >}}
 
